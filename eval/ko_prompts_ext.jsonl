@@ -1,0 +1,200 @@
+{"id": "x-daily-01", "category": "daily", "messages": [{"role": "user", "content": "비 오는 주말에 집에서 할 만한 일을 추천해줘."}]}
+{"id": "x-daily-02", "category": "daily", "messages": [{"role": "user", "content": "원룸을 넓어 보이게 꾸미는 방법을 알려줘."}]}
+{"id": "x-daily-03", "category": "daily", "messages": [{"role": "user", "content": "된장찌개와 어울리는 반찬 다섯 가지를 만드는 법과 함께 알려줘."}]}
+{"id": "x-daily-04", "category": "daily", "messages": [{"role": "user", "content": "장마철 빨래에서 냄새가 나지 않게 말리는 방법은?"}]}
+{"id": "x-daily-05", "category": "daily", "messages": [{"role": "user", "content": "처음 강아지를 키우는 사람이 준비해야 할 것을 정리해줘."}]}
+{"id": "x-daily-06", "category": "daily", "messages": [{"role": "user", "content": "불면증이 있을 때 잠자리에 들기 전 습관을 추천해줘."}]}
+{"id": "x-daily-07", "category": "daily", "messages": [{"role": "user", "content": "초등학생 아이와 함께 할 수 있는 과학 실험을 소개해줘."}]}
+{"id": "x-daily-08", "category": "daily", "messages": [{"role": "user", "content": "명절에 친척들과 갈등 없이 지내는 방법을 조언해줘."}]}
+{"id": "x-daily-09", "category": "daily", "messages": [{"role": "user", "content": "자취생을 위한 일주일 식단을 짜줘."}]}
+{"id": "x-daily-10", "category": "daily", "messages": [{"role": "user", "content": "겨울철 난방비를 줄이는 방법을 알려줘."}]}
+{"id": "x-daily-11", "category": "daily", "messages": [{"role": "user", "content": "등산 초보자가 챙겨야 할 준비물과 주의할 점은?"}]}
+{"id": "x-daily-12", "category": "daily", "messages": [{"role": "user", "content": "제주도 3박 4일 여행 일정을 짜줘."}]}
+{"id": "x-daily-13", "category": "daily", "messages": [{"role": "user", "content": "경주에서 하루 동안 둘러볼 코스를 추천해줘."}]}
+{"id": "x-daily-14", "category": "daily", "messages": [{"role": "user", "content": "부산에서 꼭 먹어봐야 할 음식을 소개해줘."}]}
+{"id": "x-daily-15", "category": "daily", "messages": [{"role": "user", "content": "커피를 줄이고 싶은데 어떤 차를 마시면 좋을까?"}]}
+{"id": "x-daily-16", "category": "daily", "messages": [{"role": "user", "content": "허리 통증을 줄이는 스트레칭을 설명해줘."}]}
+{"id": "x-daily-17", "category": "daily", "messages": [{"role": "user", "content": "결혼식 축사를 부탁받았어. 어떻게 준비하면 좋을까?"}]}
+{"id": "x-daily-18", "category": "daily", "messages": [{"role": "user", "content": "돌잔치 준비 순서를 알려줘."}]}
+{"id": "x-daily-19", "category": "daily", "messages": [{"role": "user", "content": "김장을 처음 해보는데 순서대로 알려줘."}]}
+{"id": "x-daily-20", "category": "daily", "messages": [{"role": "user", "content": "냉장고를 효율적으로 정리하는 방법은?"}]}
+{"id": "x-daily-21", "category": "daily", "messages": [{"role": "user", "content": "중고 거래를 안전하게 하는 방법을 정리해줘."}]}
+{"id": "x-daily-22", "category": "daily", "messages": [{"role": "user", "content": "전세 계약을 할 때 확인해야 할 사항을 알려줘."}]}
+{"id": "x-daily-23", "category": "daily", "messages": [{"role": "user", "content": "자동차 정기 점검 항목을 설명해줘."}]}
+{"id": "x-daily-24", "category": "daily", "messages": [{"role": "user", "content": "발표할 때 긴장을 줄이는 방법을 알려줘."}]}
+{"id": "x-daily-25", "category": "daily", "messages": [{"role": "user", "content": "사춘기 자녀와 대화하는 방법을 조언해줘."}]}
+{"id": "x-daily-26", "category": "daily", "messages": [{"role": "user", "content": "피부가 건조할 때 관리하는 방법은?"}]}
+{"id": "x-daily-27", "category": "daily", "messages": [{"role": "user", "content": "가을에 가기 좋은 국내 단풍 명소를 추천해줘."}]}
+{"id": "x-daily-28", "category": "daily", "messages": [{"role": "user", "content": "텃밭에서 키우기 쉬운 채소와 재배 방법을 알려줘."}]}
+{"id": "x-daily-29", "category": "daily", "messages": [{"role": "user", "content": "봄철 알레르기를 줄이는 생활 습관은?"}]}
+{"id": "x-daily-30", "category": "daily", "messages": [{"role": "user", "content": "독서 습관을 들이는 방법을 단계별로 설명해줘."}]}
+{"id": "x-business-01", "category": "business", "messages": [{"role": "user", "content": "신입 사원 환영 이메일을 작성해줘."}]}
+{"id": "x-business-02", "category": "business", "messages": [{"role": "user", "content": "주간 업무 보고서를 잘 쓰는 방법을 예시와 함께 설명해줘."}]}
+{"id": "x-business-03", "category": "business", "messages": [{"role": "user", "content": "고객 불만 전화를 받을 때의 응대 요령을 정리해줘."}]}
+{"id": "x-business-04", "category": "business", "messages": [{"role": "user", "content": "프로젝트 일정이 늦어질 때 상사에게 보고하는 글을 써줘."}]}
+{"id": "x-business-05", "category": "business", "messages": [{"role": "user", "content": "소규모 카페의 여름 홍보 계획을 세워줘."}]}
+{"id": "x-business-06", "category": "business", "messages": [{"role": "user", "content": "채용 공고문을 작성해줘. 직무는 생산 관리 담당자야."}]}
+{"id": "x-business-07", "category": "business", "messages": [{"role": "user", "content": "퇴사 의사를 정중하게 전하는 글을 써줘."}]}
+{"id": "x-business-08", "category": "business", "messages": [{"role": "user", "content": "회의를 짧고 효율적으로 운영하는 방법은?"}]}
+{"id": "x-business-09", "category": "business", "messages": [{"role": "user", "content": "설비 고장으로 인한 생산 중단 경위서를 작성해줘."}]}
+{"id": "x-business-10", "category": "business", "messages": [{"role": "user", "content": "품질 불량 원인 분석 보고서의 목차와 내용을 제안해줘."}]}
+{"id": "x-business-11", "category": "business", "messages": [{"role": "user", "content": "안전 교육 계획서를 작성해줘."}]}
+{"id": "x-business-12", "category": "business", "messages": [{"role": "user", "content": "협력 업체에 견적을 요청하는 메일을 써줘."}]}
+{"id": "x-business-13", "category": "business", "messages": [{"role": "user", "content": "창고 재고 관리 방식을 개선하는 방안을 제안해줘."}]}
+{"id": "x-business-14", "category": "business", "messages": [{"role": "user", "content": "재택근무 운영 지침을 만들어줘."}]}
+{"id": "x-business-15", "category": "business", "messages": [{"role": "user", "content": "신제품 설명회 진행 순서를 짜줘."}]}
+{"id": "x-business-16", "category": "business", "messages": [{"role": "user", "content": "업무 인수인계서 양식을 예시 내용과 함께 만들어줘."}]}
+{"id": "x-business-17", "category": "business", "messages": [{"role": "user", "content": "직원 만족도 조사 문항을 열 개 만들어줘."}]}
+{"id": "x-business-18", "category": "business", "messages": [{"role": "user", "content": "매출이 줄어든 원인을 분석하는 절차를 설명해줘."}]}
+{"id": "x-business-19", "category": "business", "messages": [{"role": "user", "content": "계약서를 검토할 때 주의할 점을 알려줘."}]}
+{"id": "x-business-20", "category": "business", "messages": [{"role": "user", "content": "연봉 협상을 준비하는 방법을 조언해줘."}]}
+{"id": "x-business-21", "category": "business", "messages": [{"role": "user", "content": "팀원에게 건설적인 의견을 전하는 방법을 예시와 함께 알려줘."}]}
+{"id": "x-business-22", "category": "business", "messages": [{"role": "user", "content": "온라인 쇼핑몰 환불 정책 안내문을 작성해줘."}]}
+{"id": "x-business-23", "category": "business", "messages": [{"role": "user", "content": "공장 견학 안내문을 작성해줘."}]}
+{"id": "x-business-24", "category": "business", "messages": [{"role": "user", "content": "사업 계획서의 시장 분석 부분을 어떻게 쓰는지 설명해줘."}]}
+{"id": "x-business-25", "category": "business", "messages": [{"role": "user", "content": "야근을 줄이기 위한 업무 개선안을 제안해줘."}]}
+{"id": "x-business-26", "category": "business", "messages": [{"role": "user", "content": "납품 검수 절차를 단계별로 정리해줘."}]}
+{"id": "x-business-27", "category": "business", "messages": [{"role": "user", "content": "거래처 방문 후 감사 인사 메일을 써줘."}]}
+{"id": "x-business-28", "category": "business", "messages": [{"role": "user", "content": "직장 내 괴롭힘 예방 교육 자료의 개요를 만들어줘."}]}
+{"id": "x-business-29", "category": "business", "messages": [{"role": "user", "content": "에너지 절감 활동 계획을 세워줘."}]}
+{"id": "x-business-30", "category": "business", "messages": [{"role": "user", "content": "작업 표준서를 작성하는 방법을 설명해줘."}]}
+{"id": "x-technical-01", "category": "technical", "messages": [{"role": "user", "content": "딥러닝에서 과적합이 생기는 이유와 막는 방법을 설명해줘."}]}
+{"id": "x-technical-02", "category": "technical", "messages": [{"role": "user", "content": "데이터베이스 색인이 조회를 빠르게 하는 원리를 설명해줘."}]}
+{"id": "x-technical-03", "category": "technical", "messages": [{"role": "user", "content": "운영체제의 프로세스와 스레드의 차이를 설명해줘."}]}
+{"id": "x-technical-04", "category": "technical", "messages": [{"role": "user", "content": "전기 자동차 배터리의 작동 원리를 설명해줘."}]}
+{"id": "x-technical-05", "category": "technical", "messages": [{"role": "user", "content": "원심 펌프에서 공동 현상이 생기는 원인과 대책을 설명해줘."}]}
+{"id": "x-technical-06", "category": "technical", "messages": [{"role": "user", "content": "유압 장치와 공압 장치의 차이를 비교해줘."}]}
+{"id": "x-technical-07", "category": "technical", "messages": [{"role": "user", "content": "베어링 고장의 주요 원인과 진단 방법을 알려줘."}]}
+{"id": "x-technical-08", "category": "technical", "messages": [{"role": "user", "content": "용접 결함의 종류와 예방 방법을 정리해줘."}]}
+{"id": "x-technical-09", "category": "technical", "messages": [{"role": "user", "content": "열처리에서 담금질과 뜨임의 차이를 설명해줘."}]}
+{"id": "x-technical-10", "category": "technical", "messages": [{"role": "user", "content": "금속의 부식을 막는 방법을 설명해줘."}]}
+{"id": "x-technical-11", "category": "technical", "messages": [{"role": "user", "content": "반도체가 만들어지는 과정을 순서대로 설명해줘."}]}
+{"id": "x-technical-12", "category": "technical", "messages": [{"role": "user", "content": "냉장고가 차가워지는 원리를 쉽게 설명해줘."}]}
+{"id": "x-technical-13", "category": "technical", "messages": [{"role": "user", "content": "태양광 발전의 원리와 장단점을 설명해줘."}]}
+{"id": "x-technical-14", "category": "technical", "messages": [{"role": "user", "content": "암호화에서 공개키 방식이 동작하는 원리를 설명해줘."}]}
+{"id": "x-technical-15", "category": "technical", "messages": [{"role": "user", "content": "압축 알고리즘의 기본 원리를 설명해줘."}]}
+{"id": "x-technical-16", "category": "technical", "messages": [{"role": "user", "content": "변압기의 원리와 손실 종류를 설명해줘."}]}
+{"id": "x-technical-17", "category": "technical", "messages": [{"role": "user", "content": "3차원 프린터의 출력 방식별 특징을 비교해줘."}]}
+{"id": "x-technical-18", "category": "technical", "messages": [{"role": "user", "content": "진동 분석으로 회전 기계의 이상을 찾는 방법을 알려줘."}]}
+{"id": "x-technical-19", "category": "technical", "messages": [{"role": "user", "content": "콘크리트가 굳는 과정과 양생의 중요성을 설명해줘."}]}
+{"id": "x-technical-20", "category": "technical", "messages": [{"role": "user", "content": "전동기의 종류와 특징을 비교해줘."}]}
+{"id": "x-technical-21", "category": "technical", "messages": [{"role": "user", "content": "센서로 온도를 재는 방식들의 차이를 설명해줘."}]}
+{"id": "x-technical-22", "category": "technical", "messages": [{"role": "user", "content": "캐시 메모리가 필요한 이유를 설명해줘."}]}
+{"id": "x-technical-23", "category": "technical", "messages": [{"role": "user", "content": "추천 시스템이 동작하는 방식을 설명해줘."}]}
+{"id": "x-technical-24", "category": "technical", "messages": [{"role": "user", "content": "강화 학습의 기본 개념을 예를 들어 설명해줘."}]}
+{"id": "x-technical-25", "category": "technical", "messages": [{"role": "user", "content": "통계에서 신뢰 구간의 의미를 설명해줘."}]}
+{"id": "x-technical-26", "category": "technical", "messages": [{"role": "user", "content": "수처리 공정을 단계별로 설명해줘."}]}
+{"id": "x-technical-27", "category": "technical", "messages": [{"role": "user", "content": "나사의 풀림을 막는 방법을 정리해줘."}]}
+{"id": "x-technical-28", "category": "technical", "messages": [{"role": "user", "content": "윤활유의 점도가 중요한 이유를 설명해줘."}]}
+{"id": "x-technical-29", "category": "technical", "messages": [{"role": "user", "content": "밸브의 종류와 용도를 정리해줘."}]}
+{"id": "x-technical-30", "category": "technical", "messages": [{"role": "user", "content": "플라스틱 사출 성형에서 생기는 불량과 대책을 알려줘."}]}
+{"id": "x-knowledge-01", "category": "knowledge", "messages": [{"role": "user", "content": "조선 시대 과거 제도를 설명해줘."}]}
+{"id": "x-knowledge-02", "category": "knowledge", "messages": [{"role": "user", "content": "훈민정음이 만들어진 배경과 의의를 설명해줘."}]}
+{"id": "x-knowledge-03", "category": "knowledge", "messages": [{"role": "user", "content": "임진왜란의 전개 과정을 정리해줘."}]}
+{"id": "x-knowledge-04", "category": "knowledge", "messages": [{"role": "user", "content": "고려 시대 무신 정권을 설명해줘."}]}
+{"id": "x-knowledge-05", "category": "knowledge", "messages": [{"role": "user", "content": "신라의 골품제를 설명해줘."}]}
+{"id": "x-knowledge-06", "category": "knowledge", "messages": [{"role": "user", "content": "삼국 통일의 과정과 한계를 설명해줘."}]}
+{"id": "x-knowledge-07", "category": "knowledge", "messages": [{"role": "user", "content": "조선 후기 실학의 특징과 주요 학자를 소개해줘."}]}
+{"id": "x-knowledge-08", "category": "knowledge", "messages": [{"role": "user", "content": "동학 농민 운동의 원인과 결과를 정리해줘."}]}
+{"id": "x-knowledge-09", "category": "knowledge", "messages": [{"role": "user", "content": "갑오개혁의 주요 내용을 설명해줘."}]}
+{"id": "x-knowledge-10", "category": "knowledge", "messages": [{"role": "user", "content": "대동법이 시행된 이유와 영향을 설명해줘."}]}
+{"id": "x-knowledge-11", "category": "knowledge", "messages": [{"role": "user", "content": "병자호란의 배경과 결과를 설명해줘."}]}
+{"id": "x-knowledge-12", "category": "knowledge", "messages": [{"role": "user", "content": "고구려의 전성기를 이끈 왕들의 업적을 설명해줘."}]}
+{"id": "x-knowledge-13", "category": "knowledge", "messages": [{"role": "user", "content": "발해의 문화적 특징을 설명해줘."}]}
+{"id": "x-knowledge-14", "category": "knowledge", "messages": [{"role": "user", "content": "유교의 핵심 사상을 설명해줘."}]}
+{"id": "x-knowledge-15", "category": "knowledge", "messages": [{"role": "user", "content": "도가 사상의 무위자연을 설명해줘."}]}
+{"id": "x-knowledge-16", "category": "knowledge", "messages": [{"role": "user", "content": "불교의 연기설을 쉽게 설명해줘."}]}
+{"id": "x-knowledge-17", "category": "knowledge", "messages": [{"role": "user", "content": "성리학의 이기론을 설명해줘."}]}
+{"id": "x-knowledge-18", "category": "knowledge", "messages": [{"role": "user", "content": "이황과 이이의 사상을 비교해줘."}]}
+{"id": "x-knowledge-19", "category": "knowledge", "messages": [{"role": "user", "content": "맹자의 성선설과 순자의 성악설을 비교해줘."}]}
+{"id": "x-knowledge-20", "category": "knowledge", "messages": [{"role": "user", "content": "법가 사상의 특징과 역사적 영향을 설명해줘."}]}
+{"id": "x-knowledge-21", "category": "knowledge", "messages": [{"role": "user", "content": "손자병법의 주요 내용을 정리해줘."}]}
+{"id": "x-knowledge-22", "category": "knowledge", "messages": [{"role": "user", "content": "삼국지연의의 적벽대전을 설명해줘."}]}
+{"id": "x-knowledge-23", "category": "knowledge", "messages": [{"role": "user", "content": "진시황의 업적과 평가를 정리해줘."}]}
+{"id": "x-knowledge-24", "category": "knowledge", "messages": [{"role": "user", "content": "당나라 문화의 특징을 설명해줘."}]}
+{"id": "x-knowledge-25", "category": "knowledge", "messages": [{"role": "user", "content": "송나라의 경제 발전을 설명해줘."}]}
+{"id": "x-knowledge-26", "category": "knowledge", "messages": [{"role": "user", "content": "명나라의 해외 원정을 설명해줘."}]}
+{"id": "x-knowledge-27", "category": "knowledge", "messages": [{"role": "user", "content": "아편 전쟁의 원인과 결과를 설명해줘."}]}
+{"id": "x-knowledge-28", "category": "knowledge", "messages": [{"role": "user", "content": "신해혁명의 과정과 의의를 설명해줘."}]}
+{"id": "x-knowledge-29", "category": "knowledge", "messages": [{"role": "user", "content": "일본의 에도 시대 사회 구조를 설명해줘."}]}
+{"id": "x-knowledge-30", "category": "knowledge", "messages": [{"role": "user", "content": "일본의 전국 시대를 대표하는 인물들을 소개해줘."}]}
+{"id": "x-knowledge-31", "category": "knowledge", "messages": [{"role": "user", "content": "가마쿠라 막부의 성립 과정을 설명해줘."}]}
+{"id": "x-knowledge-32", "category": "knowledge", "messages": [{"role": "user", "content": "한의학에서 말하는 음양오행을 설명해줘."}]}
+{"id": "x-knowledge-33", "category": "knowledge", "messages": [{"role": "user", "content": "한의학의 경락 개념을 설명해줘."}]}
+{"id": "x-knowledge-34", "category": "knowledge", "messages": [{"role": "user", "content": "사상의학의 네 가지 체질을 설명해줘."}]}
+{"id": "x-knowledge-35", "category": "knowledge", "messages": [{"role": "user", "content": "한약재 인삼과 황기의 효능을 비교해줘."}]}
+{"id": "x-knowledge-36", "category": "knowledge", "messages": [{"role": "user", "content": "침과 뜸의 차이를 설명해줘."}]}
+{"id": "x-knowledge-37", "category": "knowledge", "messages": [{"role": "user", "content": "풍수지리의 기본 개념을 설명해줘."}]}
+{"id": "x-knowledge-38", "category": "knowledge", "messages": [{"role": "user", "content": "사주팔자가 무엇인지 설명해줘."}]}
+{"id": "x-knowledge-39", "category": "knowledge", "messages": [{"role": "user", "content": "24절기를 계절별로 설명해줘."}]}
+{"id": "x-knowledge-40", "category": "knowledge", "messages": [{"role": "user", "content": "십이지신의 의미를 설명해줘."}]}
+{"id": "x-knowledge-41", "category": "knowledge", "messages": [{"role": "user", "content": "한국 전통 혼례의 절차를 설명해줘."}]}
+{"id": "x-knowledge-42", "category": "knowledge", "messages": [{"role": "user", "content": "제사 상차림의 원칙을 설명해줘."}]}
+{"id": "x-knowledge-43", "category": "knowledge", "messages": [{"role": "user", "content": "한옥의 구조와 특징을 설명해줘."}]}
+{"id": "x-knowledge-44", "category": "knowledge", "messages": [{"role": "user", "content": "고려청자와 조선백자의 특징을 비교해줘."}]}
+{"id": "x-knowledge-45", "category": "knowledge", "messages": [{"role": "user", "content": "판소리의 구성 요소와 대표 작품을 설명해줘."}]}
+{"id": "x-knowledge-46", "category": "knowledge", "messages": [{"role": "user", "content": "한국 전통 음악에서 쓰는 악기를 소개해줘."}]}
+{"id": "x-knowledge-47", "category": "knowledge", "messages": [{"role": "user", "content": "김홍도와 신윤복의 화풍을 비교해줘."}]}
+{"id": "x-knowledge-48", "category": "knowledge", "messages": [{"role": "user", "content": "서예의 서체 종류를 설명해줘."}]}
+{"id": "x-knowledge-49", "category": "knowledge", "messages": [{"role": "user", "content": "수묵화의 특징과 감상법을 설명해줘."}]}
+{"id": "x-knowledge-50", "category": "knowledge", "messages": [{"role": "user", "content": "바둑의 역사와 기본 규칙을 설명해줘."}]}
+{"id": "x-knowledge-51", "category": "knowledge", "messages": [{"role": "user", "content": "태권도의 역사와 정신을 설명해줘."}]}
+{"id": "x-knowledge-52", "category": "knowledge", "messages": [{"role": "user", "content": "두부가 만들어진 유래와 제조 과정을 설명해줘."}]}
+{"id": "x-knowledge-53", "category": "knowledge", "messages": [{"role": "user", "content": "차 문화가 동아시아에 퍼진 과정을 설명해줘."}]}
+{"id": "x-knowledge-54", "category": "knowledge", "messages": [{"role": "user", "content": "비단길이 문화 교류에 미친 영향을 설명해줘."}]}
+{"id": "x-knowledge-55", "category": "knowledge", "messages": [{"role": "user", "content": "종이와 인쇄술의 발전 과정을 설명해줘."}]}
+{"id": "x-knowledge-56", "category": "knowledge", "messages": [{"role": "user", "content": "몽골 제국의 확장과 영향을 설명해줘."}]}
+{"id": "x-knowledge-57", "category": "knowledge", "messages": [{"role": "user", "content": "춘추 전국 시대의 사회 변화를 설명해줘."}]}
+{"id": "x-knowledge-58", "category": "knowledge", "messages": [{"role": "user", "content": "제자백가의 주요 학파를 정리해줘."}]}
+{"id": "x-knowledge-59", "category": "knowledge", "messages": [{"role": "user", "content": "삼강오륜의 의미와 현대적 의의를 설명해줘."}]}
+{"id": "x-knowledge-60", "category": "knowledge", "messages": [{"role": "user", "content": "주자가례가 조선 사회에 준 영향을 설명해줘."}]}
+{"id": "x-knowledge-61", "category": "knowledge", "messages": [{"role": "user", "content": "화엄 사상을 쉽게 설명해줘."}]}
+{"id": "x-knowledge-62", "category": "knowledge", "messages": [{"role": "user", "content": "선종과 교종의 차이를 설명해줘."}]}
+{"id": "x-knowledge-63", "category": "knowledge", "messages": [{"role": "user", "content": "원효의 화쟁 사상을 설명해줘."}]}
+{"id": "x-knowledge-64", "category": "knowledge", "messages": [{"role": "user", "content": "정약용의 목민심서를 소개해줘."}]}
+{"id": "x-knowledge-65", "category": "knowledge", "messages": [{"role": "user", "content": "이순신의 주요 해전을 정리해줘."}]}
+{"id": "x-knowledge-66", "category": "knowledge", "messages": [{"role": "user", "content": "세종대왕의 과학 기술 업적을 설명해줘."}]}
+{"id": "x-knowledge-67", "category": "knowledge", "messages": [{"role": "user", "content": "경복궁의 주요 건물과 쓰임을 설명해줘."}]}
+{"id": "x-knowledge-68", "category": "knowledge", "messages": [{"role": "user", "content": "조선 왕조의 중앙 정치 기구를 설명해줘."}]}
+{"id": "x-knowledge-69", "category": "knowledge", "messages": [{"role": "user", "content": "봉수 제도와 파발 제도를 설명해줘."}]}
+{"id": "x-knowledge-70", "category": "knowledge", "messages": [{"role": "user", "content": "상평통보와 조선 후기 화폐 유통을 설명해줘."}]}
+{"id": "x-knowledge-71", "category": "knowledge", "messages": [{"role": "user", "content": "한국의 세시 풍속을 월별로 소개해줘."}]}
+{"id": "x-knowledge-72", "category": "knowledge", "messages": [{"role": "user", "content": "탈춤의 종류와 풍자적 성격을 설명해줘."}]}
+{"id": "x-knowledge-73", "category": "knowledge", "messages": [{"role": "user", "content": "한국 신화 속 단군 이야기를 소개하고 의미를 설명해줘."}]}
+{"id": "x-knowledge-74", "category": "knowledge", "messages": [{"role": "user", "content": "대승 불교와 상좌부 불교를 비교해줘."}]}
+{"id": "x-knowledge-75", "category": "knowledge", "messages": [{"role": "user", "content": "메이지 유신이 일본 사회를 어떻게 바꾸었는지 설명해줘."}]}
+{"id": "x-knowledge-76", "category": "knowledge", "messages": [{"role": "user", "content": "대만의 근현대사를 간단히 설명해줘."}]}
+{"id": "x-knowledge-77", "category": "knowledge", "messages": [{"role": "user", "content": "홍콩 반환의 배경을 설명해줘."}]}
+{"id": "x-knowledge-78", "category": "knowledge", "messages": [{"role": "user", "content": "문화 대혁명의 원인과 결과를 설명해줘."}]}
+{"id": "x-knowledge-79", "category": "knowledge", "messages": [{"role": "user", "content": "르네상스가 일어난 배경을 설명해줘."}]}
+{"id": "x-knowledge-80", "category": "knowledge", "messages": [{"role": "user", "content": "프랑스 혁명의 전개 과정을 설명해줘."}]}
+{"id": "x-longform-01", "category": "longform", "messages": [{"role": "user", "content": "인공지능이 일자리에 미치는 영향에 대해 찬반 양쪽 관점에서 긴 글을 써줘."}]}
+{"id": "x-longform-02", "category": "longform", "messages": [{"role": "user", "content": "저출산 문제의 원인과 해결 방안을 주제로 논설문을 써줘."}]}
+{"id": "x-longform-03", "category": "longform", "messages": [{"role": "user", "content": "바닷가 마을을 배경으로 한 짧은 소설을 써줘."}]}
+{"id": "x-longform-04", "category": "longform", "messages": [{"role": "user", "content": "할머니와의 추억을 주제로 수필을 써줘."}]}
+{"id": "x-longform-05", "category": "longform", "messages": [{"role": "user", "content": "지방 소멸 문제를 다룬 칼럼을 써줘."}]}
+{"id": "x-longform-06", "category": "longform", "messages": [{"role": "user", "content": "기후 변화가 우리 식탁에 주는 영향을 설명하는 기사를 써줘."}]}
+{"id": "x-longform-07", "category": "longform", "messages": [{"role": "user", "content": "전통 시장을 살리는 방안에 대한 보고서를 써줘."}]}
+{"id": "x-longform-08", "category": "longform", "messages": [{"role": "user", "content": "조선 시대 궁궐을 배경으로 한 추리 소설의 첫 장을 써줘."}]}
+{"id": "x-longform-09", "category": "longform", "messages": [{"role": "user", "content": "무협 소설의 도입부를 써줘. 주인공은 떠돌이 검객이야."}]}
+{"id": "x-longform-10", "category": "longform", "messages": [{"role": "user", "content": "스마트 공장 도입의 장점과 위험을 다룬 글을 써줘."}]}
+{"id": "x-longform-11", "category": "longform", "messages": [{"role": "user", "content": "고전 문학을 읽어야 하는 이유에 대한 글을 써줘."}]}
+{"id": "x-longform-12", "category": "longform", "messages": [{"role": "user", "content": "도시 농업의 가능성을 소개하는 글을 써줘."}]}
+{"id": "x-longform-13", "category": "longform", "messages": [{"role": "user", "content": "한국 음식의 세계화를 주제로 글을 써줘."}]}
+{"id": "x-longform-14", "category": "longform", "messages": [{"role": "user", "content": "느리게 사는 삶에 대한 에세이를 써줘."}]}
+{"id": "x-longform-15", "category": "longform", "messages": [{"role": "user", "content": "노인 돌봄 문제와 기술의 역할을 다룬 글을 써줘."}]}
+{"id": "x-longform-16", "category": "longform", "messages": [{"role": "user", "content": "산사에서 보낸 하룻밤을 묘사하는 글을 써줘."}]}
+{"id": "x-longform-17", "category": "longform", "messages": [{"role": "user", "content": "동양 철학의 관점에서 행복을 논하는 글을 써줘."}]}
+{"id": "x-longform-18", "category": "longform", "messages": [{"role": "user", "content": "역사 속 리더십의 사례를 비교하는 글을 써줘."}]}
+{"id": "x-longform-19", "category": "longform", "messages": [{"role": "user", "content": "미래의 병원을 상상해 묘사하는 글을 써줘."}]}
+{"id": "x-longform-20", "category": "longform", "messages": [{"role": "user", "content": "공교육이 나아갈 방향을 제안하는 글을 써줘."}]}
+{"id": "x-code-01", "category": "code", "messages": [{"role": "user", "content": "파이썬으로 할 일 목록을 관리하는 간단한 프로그램을 만들고 설명해줘."}]}
+{"id": "x-code-02", "category": "code", "messages": [{"role": "user", "content": "정규 표현식의 기본 문법을 예제와 함께 설명해줘."}]}
+{"id": "x-code-03", "category": "code", "messages": [{"role": "user", "content": "재귀 함수가 무엇인지 예제 코드로 설명해줘."}]}
+{"id": "x-code-04", "category": "code", "messages": [{"role": "user", "content": "엑셀 파일을 읽어 합계를 구하는 파이썬 코드를 작성하고 설명해줘."}]}
+{"id": "x-code-05", "category": "code", "messages": [{"role": "user", "content": "이진 탐색을 구현하고 동작 과정을 설명해줘."}]}
+{"id": "x-code-06", "category": "code", "messages": [{"role": "user", "content": "깃에서 충돌이 났을 때 해결하는 방법을 설명해줘."}]}
+{"id": "x-code-07", "category": "code", "messages": [{"role": "user", "content": "자바스크립트의 비동기 처리를 예제와 함께 설명해줘."}]}
+{"id": "x-code-08", "category": "code", "messages": [{"role": "user", "content": "웹 페이지가 느릴 때 원인을 찾는 방법을 설명해줘."}]}
+{"id": "x-code-09", "category": "code", "messages": [{"role": "user", "content": "단위 테스트를 작성하는 방법을 예제로 설명해줘."}]}
+{"id": "x-code-10", "category": "code", "messages": [{"role": "user", "content": "객체 지향 프로그래밍의 상속과 조합을 비교해줘."}]}

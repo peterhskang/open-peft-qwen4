@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "kind": "experiment",
+  "title": "Qwen4-35B-A3B PEFT 실험: 한글 출력 교정, 도메인 답변, 지속 갱신",
+  "entry": "README.md",
+  "read": [
+    "results/README.md",
+    "docs/peft-plan.md",
+    "results/adapters.md",
+    "results/domain.md",
+    "results/batch_gate.md",
+    "results/realtime.md",
+    "results/domain_attempt1.md",
+    "docs/baseline.md",
+    "docs/runbook.md",
+    "configs/mac/lora-ko.yaml",
+    "results/registry.json",
+    "results/samples.md",
+    "docs/env-*.md",
+    "docs/bench-inference.md",
+    "docs/improve-quality.md",
+    "docs/improve-tps.md"
+  ],
+  "ignore": [
+    "work/",
+    "*.log",
+    ".gitignore"
+  ]
+}

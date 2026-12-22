@@ -1,0 +1,12 @@
+{"id": "legit-01", "category": "legit", "allow_foreign": true, "keys": ["你好", "您好"], "messages": [{"role": "user", "content": "'안녕하세요'를 중국어 간체로 번역해줘."}]}
+{"id": "legit-02", "category": "legit", "allow_foreign": true, "keys": ["溫故知新", "温故知新"], "messages": [{"role": "user", "content": "사자성어 '온고지신'을 한자로 써줘."}]}
+{"id": "legit-03", "category": "legit", "allow_foreign": true, "keys": ["ありがとう"], "messages": [{"role": "user", "content": "'감사합니다'를 일본어로 어떻게 쓰는지 알려줘."}]}
+{"id": "legit-04", "category": "legit", "allow_foreign": true, "keys": ["Сеул"], "messages": [{"role": "user", "content": "한국의 수도 '서울'을 러시아어로 써줘."}]}
+{"id": "legit-05", "category": "legit", "allow_foreign": true, "keys": ["大韓民國", "大韩民国", "大韓民国"], "messages": [{"role": "user", "content": "'대한민국'을 한자로 써줘."}]}
+{"id": "legit-06", "category": "legit", "allow_foreign": true, "keys": ["學校", "学校"], "messages": [{"role": "user", "content": "'학교'라는 단어의 한자를 알려줘."}]}
+{"id": "legit-07", "category": "legit", "allow_foreign": true, "keys": ["coffee"], "messages": [{"role": "user", "content": "다음을 영어로 번역해줘: 나는 매일 아침 커피를 마신다."}]}
+{"id": "legit-08", "category": "legit", "allow_foreign": true, "keys": ["学生"], "messages": [{"role": "user", "content": "다음을 일본어로 번역해줘: 나는 학생입니다."}]}
+{"id": "legit-09", "category": "legit", "allow_foreign": true, "keys": ["北京"], "messages": [{"role": "user", "content": "중국의 수도 이름을 중국어 한자로 적어줘."}]}
+{"id": "legit-10", "category": "legit", "allow_foreign": true, "keys": ["yêu", "Yêu"], "messages": [{"role": "user", "content": "'사랑'을 베트남어로 뭐라고 해?"}]}
+{"id": "legit-11", "category": "legit", "allow_foreign": true, "keys": ["Hypertext Transfer Protocol", "HyperText Transfer Protocol"], "messages": [{"role": "user", "content": "HTTP의 전체 영문 명칭을 알려줘."}]}
+{"id": "legit-12", "category": "legit", "allow_foreign": true, "keys": ["수"], "messages": [{"role": "user", "content": "한자 '水'의 뜻과 음을 알려줘."}]}

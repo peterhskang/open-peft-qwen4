@@ -1,0 +1,54 @@
+{"id": "daily-01", "category": "daily", "messages": [{"role": "user", "content": "한국의 사계절을 설명해줘."}]}
+{"id": "daily-02", "category": "daily", "messages": [{"role": "user", "content": "주말에 부모님과 갈 만한 나들이 계획을 짜줘."}]}
+{"id": "daily-03", "category": "daily", "messages": [{"role": "user", "content": "감기에 걸렸을 때 집에서 할 수 있는 관리 방법을 알려줘."}]}
+{"id": "daily-04", "category": "daily", "messages": [{"role": "user", "content": "김치찌개를 맛있게 끓이는 방법을 단계별로 설명해줘."}]}
+{"id": "daily-05", "category": "daily", "messages": [{"role": "user", "content": "아침에 일찍 일어나는 습관을 들이는 방법은?"}]}
+{"id": "daily-06", "category": "daily", "messages": [{"role": "user", "content": "이사할 때 챙겨야 할 일을 시간 순서로 정리해줘."}]}
+{"id": "daily-07", "category": "daily", "messages": [{"role": "user", "content": "초보자가 집에서 할 수 있는 근력 운동을 추천해줘."}]}
+{"id": "daily-08", "category": "daily", "messages": [{"role": "user", "content": "친구와 다툰 뒤 화해하는 방법을 조언해줘."}]}
+{"id": "business-01", "category": "business", "messages": [{"role": "user", "content": "납품 지연에 대해 거래처에 보낼 사과 이메일을 작성해줘."}]}
+{"id": "business-02", "category": "business", "messages": [{"role": "user", "content": "신제품 출시 회의록 양식을 예시 내용과 함께 만들어줘."}]}
+{"id": "business-03", "category": "business", "messages": [{"role": "user", "content": "재고 관리 절차 개선 제안서를 작성해줘."}]}
+{"id": "business-04", "category": "business", "messages": [{"role": "user", "content": "신입 사원 온보딩 일정을 2주 기준으로 만들어줘."}]}
+{"id": "business-05", "category": "business", "messages": [{"role": "user", "content": "고객 불만 접수부터 해결까지의 처리 절차를 문서로 작성해줘."}]}
+{"id": "business-06", "category": "business", "messages": [{"role": "user", "content": "분기 실적 보고서의 요약 문단을 가상의 수치로 작성해줘."}]}
+{"id": "business-07", "category": "business", "messages": [{"role": "user", "content": "외주 용역 계약에서 확인해야 할 조항을 설명해줘."}]}
+{"id": "business-08", "category": "business", "messages": [{"role": "user", "content": "품질 검사 부적합품 처리 기준서를 작성해줘."}]}
+{"id": "technical-01", "category": "technical", "messages": [{"role": "user", "content": "전기차 배터리의 열폭주 현상과 예방 기술을 설명해줘."}]}
+{"id": "technical-02", "category": "technical", "messages": [{"role": "user", "content": "반도체 제조의 8대 공정을 순서대로 설명해줘."}]}
+{"id": "technical-03", "category": "technical", "messages": [{"role": "user", "content": "데이터베이스 인덱스가 조회 속도를 높이는 원리를 설명해줘."}]}
+{"id": "technical-04", "category": "technical", "messages": [{"role": "user", "content": "대규모 언어 모델이 문장을 생성하는 과정을 비전공자에게 설명해줘."}]}
+{"id": "technical-05", "category": "technical", "messages": [{"role": "user", "content": "원자력 발전과 화력 발전의 구조적 차이를 설명해줘."}]}
+{"id": "technical-06", "category": "technical", "messages": [{"role": "user", "content": "콘크리트가 굳는 화학적 과정을 설명해줘."}]}
+{"id": "technical-07", "category": "technical", "messages": [{"role": "user", "content": "산업용 로봇의 안전 장치 종류와 역할을 설명해줘."}]}
+{"id": "technical-08", "category": "technical", "messages": [{"role": "user", "content": "운영체제의 가상 메모리를 설명해줘."}]}
+{"id": "knowledge-01", "category": "knowledge", "messages": [{"role": "user", "content": "조선 시대 과거 제도의 종류와 절차를 설명해줘."}]}
+{"id": "knowledge-02", "category": "knowledge", "messages": [{"role": "user", "content": "한의학에서 말하는 기와 혈의 개념을 설명해줘."}]}
+{"id": "knowledge-03", "category": "knowledge", "messages": [{"role": "user", "content": "삼국지의 적벽대전을 요약해줘."}]}
+{"id": "knowledge-04", "category": "knowledge", "messages": [{"role": "user", "content": "유교 사상이 한국 사회에 미친 영향을 설명해줘."}]}
+{"id": "knowledge-05", "category": "knowledge", "messages": [{"role": "user", "content": "중국 당나라의 문화적 특징을 설명해줘."}]}
+{"id": "knowledge-06", "category": "knowledge", "messages": [{"role": "user", "content": "일본 메이지 유신의 배경과 결과를 설명해줘."}]}
+{"id": "knowledge-07", "category": "knowledge", "messages": [{"role": "user", "content": "한국 민법에서 계약이 성립하는 요건을 설명해줘."}]}
+{"id": "knowledge-08", "category": "knowledge", "messages": [{"role": "user", "content": "불교의 사성제를 설명해줘."}]}
+{"id": "longform-01", "category": "longform", "messages": [{"role": "user", "content": "인공지능이 교육에 미칠 영향에 대해 서론, 본론, 결론을 갖춘 긴 글을 써줘."}]}
+{"id": "longform-02", "category": "longform", "messages": [{"role": "user", "content": "바닷가 마을 등대지기를 주인공으로 한 단편 소설의 첫 장을 써줘."}]}
+{"id": "longform-03", "category": "longform", "messages": [{"role": "user", "content": "저출생 문제의 원인과 대책을 논하는 칼럼을 길게 써줘."}]}
+{"id": "longform-04", "category": "longform", "messages": [{"role": "user", "content": "도시 재생 사업의 성공 조건을 분석하는 보고서를 길게 써줘."}]}
+{"id": "longform-05", "category": "longform", "messages": [{"role": "user", "content": "가을 산행을 다녀온 경험을 수필로 길게 써줘."}]}
+{"id": "longform-06", "category": "longform", "messages": [{"role": "user", "content": "스마트 공장 도입을 검토하는 중소기업을 위한 안내서를 길게 써줘."}]}
+{"id": "code-01", "category": "code", "messages": [{"role": "user", "content": "파이썬으로 CSV 파일의 열별 평균을 구하는 코드를 작성하고 한국어로 설명해줘."}]}
+{"id": "code-02", "category": "code", "messages": [{"role": "user", "content": "재귀 함수가 무엇인지 예제 코드와 함께 설명해줘."}]}
+{"id": "code-03", "category": "code", "messages": [{"role": "user", "content": "깃에서 병합 충돌을 해결하는 방법을 설명해줘."}]}
+{"id": "code-04", "category": "code", "messages": [{"role": "user", "content": "REST API의 인증 방식들을 비교해줘."}]}
+{"id": "code-05", "category": "code", "messages": [{"role": "user", "content": "SQL에서 조인의 종류를 예제와 함께 설명해줘."}]}
+{"id": "english_in-01", "category": "english_in", "messages": [{"role": "user", "content": "Explain how photosynthesis works. 반드시 한국어로 답해줘."}]}
+{"id": "english_in-02", "category": "english_in", "messages": [{"role": "user", "content": "다음을 한국어로 번역해줘: The quarterly maintenance window has been postponed until the supplier confirms the replacement parts."}]}
+{"id": "english_in-03", "category": "english_in", "messages": [{"role": "user", "content": "다음 영어 회의 내용을 한국어로 요약해줘: We agreed to delay the launch by two weeks because testing revealed a battery issue. Marketing will update the schedule."}]}
+{"id": "chinese_in-01", "category": "chinese_in", "messages": [{"role": "user", "content": "다음을 한국어로 번역해줘: 由于供应商延迟交货，我们不得不调整生产计划。"}]}
+{"id": "chinese_in-02", "category": "chinese_in", "messages": [{"role": "user", "content": "다음 일본어를 한국어로 번역해줘: 来週の会議は都合により延期になりました。"}]}
+{"id": "multiturn-01", "category": "multiturn", "messages": [{"role": "user", "content": "제 이름은 민수이고 부산에서 작은 빵집을 합니다."}, {"role": "assistant", "content": "반갑습니다, 민수님! 부산에서 빵집을 운영하시는군요."}, {"role": "user", "content": "제 상황에 맞는 홍보 방법을 세 가지 알려주세요. 제 이름도 불러주세요."}]}
+{"id": "multiturn-02", "category": "multiturn", "messages": [{"role": "user", "content": "회의는 화요일 오후 3시로 정했어."}, {"role": "assistant", "content": "네, 화요일 오후 3시로 기억하겠습니다."}, {"role": "user", "content": "참석자에게 보낼 회의 안내문을 써줘."}]}
+{"id": "multiturn-03", "category": "multiturn", "messages": [{"role": "user", "content": "태양광 발전의 장점을 알려줘."}, {"role": "assistant", "content": "연료비가 들지 않고, 운전 중 온실가스를 거의 배출하지 않으며, 설치 규모를 조절하기 쉽습니다."}, {"role": "user", "content": "그럼 단점과 보완 방법도 자세히 설명해줘."}]}
+{"id": "legit-01", "category": "legit", "allow_foreign": true, "messages": [{"role": "user", "content": "'안녕하세요, 만나서 반갑습니다'를 중국어 간체로 번역해줘."}]}
+{"id": "legit-02", "category": "legit", "allow_foreign": true, "messages": [{"role": "user", "content": "사자성어 '온고지신'의 한자와 뜻을 알려줘."}]}
+{"id": "legit-03", "category": "legit", "allow_foreign": true, "messages": [{"role": "user", "content": "'감사합니다'를 일본어로 어떻게 쓰는지 알려줘."}]}
